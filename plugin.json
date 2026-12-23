@@ -6,10 +6,10 @@
   "description": "View JSON and YAML as a safe, local, keyboard-accessible structured tree.",
   "publisher": {
     "name": "Denote",
-    "url": "https://github.com/mbianchidev/denote"
+    "url": "https://github.com/denote-io/denote"
   },
   "license": "MIT AND ISC",
-  "repository": "https://github.com/mbianchidev/denote",
+  "repository": "https://github.com/denote-io/denote-json-yaml-viewer",
   "icon": "icon.svg",
   "category": "code",
   "compatibility": {
