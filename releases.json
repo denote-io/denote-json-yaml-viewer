@@ -5,7 +5,7 @@
     "kind": "source",
     "sourcePath": "plugins/json-yaml-viewer",
     "artifact": {
-      "url": "https://github.com/mbianchidev/denote/releases/download/v1.0.0/denote.json-yaml-viewer-0.1.0.tgz",
+      "url": "https://github.com/denote-io/denote/releases/download/v1.0.0/denote.json-yaml-viewer-0.1.0.tgz",
       "sha256": "e689562611625db190d4d34de51e60a641274dde059c9a63fe88fc04d0116bda",
       "sizeBytes": 66134
     }
@@ -16,7 +16,7 @@
     "kind": "source",
     "sourcePath": "plugins/json-yaml-viewer",
     "artifact": {
-      "url": "https://github.com/mbianchidev/denote/releases/download/v0.5.2/denote.json-yaml-viewer-0.1.1.tgz",
+      "url": "https://github.com/denote-io/denote/releases/download/v0.5.2/denote.json-yaml-viewer-0.1.1.tgz",
       "sha256": "c7809c1cd27ac62eb5fa3a05e501f95d1334fdf357be91a6b71c5b43dcc8fcdf",
       "sizeBytes": 66485
     }
@@ -27,7 +27,7 @@
     "kind": "source",
     "sourcePath": "plugins/json-yaml-viewer",
     "artifact": {
-      "url": "https://github.com/mbianchidev/denote/releases/download/v0.9.0/denote.json-yaml-viewer-0.1.3.tgz",
+      "url": "https://github.com/denote-io/denote/releases/download/v0.9.0/denote.json-yaml-viewer-0.1.3.tgz",
       "sha256": "19f6a7a74932a467e1dd88708ec4cc9b4cd61a4f0537cd65706ca94e4c715157",
       "sizeBytes": 66450
     }
@@ -38,7 +38,7 @@
     "kind": "source",
     "sourcePath": "plugins/json-yaml-viewer",
     "artifact": {
-      "url": "https://github.com/mbianchidev/denote/releases/download/v0.8.3/denote.json-yaml-viewer-0.1.2.tgz",
+      "url": "https://github.com/denote-io/denote/releases/download/v0.8.3/denote.json-yaml-viewer-0.1.2.tgz",
       "sha256": "d68194be1b2648c7cd766d89e3934d00fa45502dc2411765a3f73fbdc94782c1",
       "sizeBytes": 66438
     }
@@ -49,7 +49,7 @@
     "kind": "source",
     "sourcePath": "plugins/json-yaml-viewer",
     "artifact": {
-      "url": "https://github.com/mbianchidev/denote/releases/download/v1.0.0-rc.1/denote.json-yaml-viewer-0.1.4.tgz",
+      "url": "https://github.com/denote-io/denote/releases/download/v1.0.0-rc.1/denote.json-yaml-viewer-0.1.4.tgz",
       "sha256": "5daab944e1d6d7c85e22a81bafcad3abb742303de9a2a2fc713c81ea96456422",
       "sizeBytes": 66788
     }
