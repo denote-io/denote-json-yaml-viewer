@@ -55,9 +55,9 @@ URL, size, and SHA-256 digest.
 [v0.1.4](https://github.com/denote-io/denote-json-yaml-viewer/releases/tag/v0.1.4) republishes the identical archive Denote
 already offers (`5daab944e1d6d7c85e22a81bafcad3abb742303de9a2a2fc713c81ea96456422`, 66788 bytes),
 built from source commit `75937a627d157f7698703485a5cb686cab9bb576` in
-denote-io/denote. The source in this repository is unchanged from that commit.
+denote-io/denote. The source of that version is unchanged from that commit.
 
-CI rebuilds that version and checks it matches the published archive byte for
+CI rebuilds the current version and checks it matches the published archive byte for
 byte, so a source change cannot ship without a version bump.
 
 ## License
